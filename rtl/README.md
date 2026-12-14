@@ -1,3 +1,3 @@
 ﻿# RTL Directory
 
-Branch A note: synthesizable RTL modules and lint checklist.
+Synthesizable RTL modules, top-level wrappers, lint checklists, and clock-domain notes.
